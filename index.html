@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Deshacer Movimientos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1> Sistema de Deshacer Movimientos</h1>
+
+<div class="container">
+
+    <div class="panel">
+        <h2>Pila de movimientos</h2>
+        <div id="stack" class="stack"></div>
+    </div>
+
+    <div class="panel">
+        <h2>Controles</h2>
+        <button class="btn-add" onclick="pushMovimiento()">Agregar movimiento</button>
+        <button class="btn-pop" onclick="popMovimiento()">Deshacer</button>
+        <button class="btn-peek" onclick="peekMovimiento()">Ver último</button>
+
+        <div class="info">
+            <p><strong>Último movimiento:</strong> <span id="ultimo">-</span></p>
+            <p><strong>Total:</strong> <span id="total">0</span></p>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    Autor - Docente: Andrew Torres Ramírez - 2026
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
